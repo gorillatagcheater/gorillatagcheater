@@ -25,12 +25,6 @@
 • Malware analysis and operating system internals  
 • VR enthusiast and hardware experimenter  
 • I love Hyprland  
-
-VR Headsets:
-Quest 2 • Rift S • CV1 • HP Reverb G2 • PSVR2
-
-Programming Languages:
-C# • Python • Lua • Bash • PowerShell • HTML/CSS
 ```
 
 ---
